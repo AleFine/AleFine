@@ -32,8 +32,8 @@ I'm a passionate developer focused on creating efficient and scalable solutions.
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AleFine&show_icons=true&theme=radical" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AleFine&layout=compact&theme=radical" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AleFine&show_icons=true&theme=radical" alt="GitHub Stats" height="200" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AleFine&langs_count=8&layout=compact&theme=radical&hide=html,css" alt="Top Languages" height="200" />
 </div>
 
 ## 🏆 Featured Projects
