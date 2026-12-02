@@ -3,7 +3,7 @@
 ## 💼 Full Stack Developer & DevOps Engineer
 
 ## 🚀 About Me
-Software developer passionate about building scalable solutions that combine solid backend development with cloud infrastructure and automation. I focus on modern architectures, CI/CD pipelines, and optimizing the complete application lifecycle. Currently studying **Systems Engineering** at Universidad Nacional de Trujillo, Peru.
+Software developer passionate about building scalable solutions that combine solid backend development with cloud infrastructure and automation. I focus on modern architectures, CI/CD pipelines, and optimizing the complete application lifecycle. 
 
 ## 💻 Tech Stack
 
