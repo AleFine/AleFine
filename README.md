@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Kevin Parimango - Backend &amp; Applied AI Engineer" width="100%" />
+<img src="./assets/banner.svg" alt="Kevin Parimango - Financial Systems, Backend and Applied AI" width="100%" />
 
 <a href="https://github.com/AleFine">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Real-time+voice+agents+%F0%9F%8E%99%EF%B8%8F;Financial+systems+that+never+lose+a+cent+%F0%9F%92%B8;Deterministic+%C2%B7+Low+latency+%C2%B7+Observable" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Financial+systems+that+never+lose+a+cent+%F0%9F%92%B8;Immutable+ledgers+%C2%B7+Event+Sourcing+%C2%B7+Idempotency;Real-time+payments%3A+fiat+%26+crypto+%E2%9A%A1;Plus+real-time+voice+agents+%F0%9F%8E%99%EF%B8%8F" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,13 +18,14 @@
 
 ## 👋 About me
 
-I'm a software engineer focused on **backend systems** (Node.js / NestJS, Python) and **production conversational AI**.
+I'm a backend engineer specialized in **financial systems**, with a second focus on **production conversational AI**.
 
-I like building things that have to be *right*: strictly consistent financial architectures, multi-tenant speech-to-speech voice platforms and RAG pipelines, with an eye on **determinism, low latency, observability and operating cost**.
+I build things that have to be *right*: strictly consistent payment and wallet architectures, real-time deposit flows, and deterministic systems with an eye on **low latency, observability and operating cost**.
 
-- 🎙️ Currently working on **real-time voice agents** and the infrastructure around them
-- 💳 Experience designing **ledger-based financial systems** with event sourcing and idempotency
-- 🧪 I care about **evaluation**: if an LLM is in production, it should be measured
+- 💳 Built the **payments & wallets** module of a trading platform: **60,000 monthly transactions** with no balance discrepancies
+- ⚡ Cut customer credit time on deposits from **25 minutes to seconds** with real-time fiat and crypto confirmation
+- 🧾 Centralized invoicing and accounting in Odoo.sh, reducing reconciliation errors by **65%**
+- 🎙️ Also building **real-time voice agents** and RAG pipelines, always measured with evaluation
 - 🎓 Systems Engineering, Universidad Nacional de Trujillo
 
 ## 🛠️ Tech stack
@@ -33,10 +34,32 @@ I like building things that have to be *right*: strictly consistent financial ar
 
 <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,postgres,redis,react,nextjs&theme=dark" alt="Core stack" />
 
+**Financial systems**
+
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![USDT](https://img.shields.io/badge/USDT-TRC20%20%C2%B7%20BSC-26A17B?style=flat-square&logo=tether&logoColor=white)
+![Immutable Ledger](https://img.shields.io/badge/Immutable%20Ledger-0f172a?style=flat-square)
+![Event Sourcing](https://img.shields.io/badge/Event%20Sourcing-0f172a?style=flat-square)
+![Idempotency](https://img.shields.io/badge/Idempotency-0f172a?style=flat-square)
+![DDD](https://img.shields.io/badge/DDD-0f172a?style=flat-square)
+![Transactional Outbox](https://img.shields.io/badge/Transactional%20Outbox-0f172a?style=flat-square)
+![Audit Partitioning](https://img.shields.io/badge/Audit%20Partitioning-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis Pub/Sub](https://img.shields.io/badge/Redis%20Pub%2FSub-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SSE](https://img.shields.io/badge/SSE-0f172a?style=flat-square)
+![Odoo.sh](https://img.shields.io/badge/Odoo.sh-714B67?style=flat-square&logo=odoo&logoColor=white)
+
+**Architecture & APIs**
+
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0f172a?style=flat-square)
+![RLS](https://img.shields.io/badge/Row--Level%20Security-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![REST](https://img.shields.io/badge/REST-009688?style=flat-square)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
 **Applied AI & voice**
 
 ![Speech-to-Speech](https://img.shields.io/badge/Speech--to--Speech-6366f1?style=flat-square)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio%20Media%20Streams-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![LiveKit](https://img.shields.io/badge/LiveKit%20%2F%20SIP-1a1a1a?style=flat-square)
@@ -44,18 +67,6 @@ I like building things that have to be *right*: strictly consistent financial ar
 ![RAG](https://img.shields.io/badge/RAG-Qdrant%20%2B%20BGE--M3-DC244C?style=flat-square)
 ![Function Calling](https://img.shields.io/badge/Function%20Calling-6366f1?style=flat-square)
 ![LLMOps](https://img.shields.io/badge/LLMOps-LLM--as--judge%20%C2%B7%20Guardrails%20%C2%B7%20Cost%20control-0f172a?style=flat-square)
-
-**Architecture & data**
-
-![DDD](https://img.shields.io/badge/DDD-0f172a?style=flat-square)
-![Event Sourcing](https://img.shields.io/badge/Event%20Sourcing-0f172a?style=flat-square)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0f172a?style=flat-square)
-![Transactional Outbox](https://img.shields.io/badge/Transactional%20Outbox-0f172a?style=flat-square)
-![RLS](https://img.shields.io/badge/Row--Level%20Security-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![REST](https://img.shields.io/badge/REST-009688?style=flat-square)
-![SSE](https://img.shields.io/badge/SSE-0f172a?style=flat-square)
-![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white)
 
 **Infrastructure & quality**
 
@@ -73,12 +84,54 @@ I like building things that have to be *right*: strictly consistent financial ar
 
 </details>
 
-## 🚀 Featured work
+## 💳 Featured work: financial systems
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎙️ Multi-tenant AI voice agents</h3>
+      <h3>🧾 Payments &amp; wallets ledger</h3>
+      <p>Core money module of a trading platform: DDD, an immutable ledger with Event Sourcing, and idempotent operations on PostgreSQL with audit partitioning.</p>
+      <ul>
+        <li><b>60,000</b> monthly transactions</li>
+        <li><b>Zero</b> balance discrepancies</li>
+      </ul>
+      <sub><code>NestJS</code> · <code>PostgreSQL</code> · <code>Event Sourcing</code> · <code>DDD</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Real-time fiat &amp; crypto deposits</h3>
+      <p>Multi-provider architecture integrating Stripe and USDT (TRC20 and BSC), with real-time confirmation through Redis Pub/Sub and SSE.</p>
+      <ul>
+        <li>Customer credit time: <b>25 min → seconds</b></li>
+      </ul>
+      <sub><code>Stripe</code> · <code>USDT</code> · <code>Redis</code> · <code>SSE</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ Client portals &amp; CRM</h3>
+      <p>Unified account, deposit and withdrawal flows in a single experience for the trading platform's customers.</p>
+      <ul>
+        <li><b>9,000</b> active users</li>
+      </ul>
+      <sub><code>Next.js</code> · <code>Radix UI</code> · <code>next-intl</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📑 Billing &amp; accounting</h3>
+      <p>Secure REST gateway that encapsulates, audits and stabilizes the Ationet SaaS billing endpoints, plus an Odoo.sh implementation to centralize invoicing and accounting.</p>
+      <ul>
+        <li>Reconciliation errors: <b>-65%</b></li>
+      </ul>
+      <sub><code>REST</code> · <code>Odoo.sh</code> · <code>Auditing</code></sub>
+    </td>
+  </tr>
+</table>
+
+## 🎙️ Featured work: applied AI
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Multi-tenant AI voice agents</h3>
       <p>SaaS platform for clinics. Voice engine migrated from an STT–LLM–TTS cascade to WebSocket speech-to-speech over Twilio Media Streams and LiveKit/SIP.</p>
       <ul>
         <li>Time to first audio: <b>~2 s → &lt;500 ms (p95)</b> at 120 concurrent calls</li>
@@ -88,41 +141,21 @@ I like building things that have to be *right*: strictly consistent financial ar
       <sub><code>Python</code> · <code>WebSocket</code> · <code>Twilio</code> · <code>LiveKit</code> · <code>LLM-as-judge</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>💳 Payments &amp; wallets ledger</h3>
-      <p>Trading platform module built with DDD and an immutable, event-sourced ledger with idempotent operations.</p>
-      <ul>
-        <li><b>60,000</b> monthly transactions, zero balance discrepancies</li>
-        <li>Stripe + USDT (TRC20 / BSC) deposits via Redis Pub/Sub and SSE</li>
-        <li>Credit time: <b>25 min → seconds</b></li>
-      </ul>
-      <sub><code>NestJS</code> · <code>PostgreSQL</code> · <code>Event Sourcing</code> · <code>Redis</code> · <code>Next.js</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔎 Multi-tenant RAG at scale</h3>
-      <p>Semantic search with BGE-M3 and Qdrant over gRPC (int8 quantization, 90k documents), synced from PostgreSQL through a transactional outbox with backpressure.</p>
-      <sub><code>Qdrant</code> · <code>BGE-M3</code> · <code>gRPC</code> · <code>Outbox</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Secure AI-powered BI</h3>
-      <p>Voice assistant that generates ECharts dashboards on top of a semantic layer with an allowlist and a parameterized SQL compiler (zero LLM interpolation), RLS, CASL permissions, kill switches and fail-closed auditing.</p>
-      <sub><code>ECharts</code> · <code>RLS</code> · <code>CASL</code> · <code>SQL</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📡 Wialon – SUTRAN telemetry gateway</h3>
-      <p>Ingestion service (REST, WebSocket, polling) with asynchronous processing to validate and transmit regulatory reports for 160 vehicles in real time.</p>
-      <sub><code>Bull</code> · <code>Redis</code> · <code>PostgreSQL</code> · <code>Docker</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏢 ERP with Clean Architecture</h3>
-      <p>Master Data and Logistics modules digitizing 1,200 daily operations, with CI/CD to AWS that cut release time from hours to under 8 minutes.</p>
-      <sub><code>NestJS</code> · <code>Next.js</code> · <code>GraphQL</code> · <code>GitHub Actions</code> · <code>AWS</code></sub>
+      <h3>Secure AI-powered BI &amp; RAG</h3>
+      <p>Voice assistant that generates ECharts dashboards over a semantic layer with an allowlist and a parameterized SQL compiler (zero LLM interpolation), protected by RLS, CASL permissions, kill switches and fail-closed auditing. Multi-tenant semantic search with BGE-M3 and Qdrant for 90k documents.</p>
+      <sub><code>ECharts</code> · <code>RLS</code> · <code>CASL</code> · <code>Qdrant</code> · <code>gRPC</code></sub>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>More backend work</b></summary>
+<br/>
+
+- 📡 **Wialon – SUTRAN telemetry gateway:** ingestion (REST, WebSocket, polling) and queue-based processing (Bull + Redis) to validate and transmit regulatory reports for 160 vehicles in real time.
+- 🏢 **Internal ERP:** Master Data and Logistics modules (NestJS, Next.js, GraphQL, Clean Architecture) digitizing 1,200 daily operations, with CI/CD to AWS cutting release time from hours to under 8 minutes.
+
+</details>
 
 ## 📈 GitHub stats
 
@@ -149,6 +182,6 @@ I like building things that have to be *right*: strictly consistent financial ar
 
 <img src="https://komarev.com/ghpvc/?username=AleFine&color=6366f1&style=flat-square" alt="Profile views" />
 
-<sub>*Deterministic systems, low latency, and costs under control.*</sub>
+<sub><i>Deterministic systems, low latency, and costs under control.</i></sub>
 
 </div>
