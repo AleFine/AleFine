@@ -1,133 +1,154 @@
-# 👋 Hi there, I'm Kevin
-
-## 💼 Full Stack Developer & DevOps Engineer
-
-## 🚀 About Me
-Software developer passionate about building scalable solutions that combine solid backend development with cloud infrastructure and automation. I focus on modern architectures, CI/CD pipelines, and optimizing the complete application lifecycle. 
-
-## 💻 Tech Stack
-
-### Backend
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-### Database
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-### DevOps & Cloud
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### APIs & Protocols
-![REST API](https://img.shields.io/badge/-REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![WebSocket](https://img.shields.io/badge/-WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-## 🚀 What I Do
-
-- 🏗️ Build scalable **ERP modules** with Clean Architecture using **Next.js**, **NestJS**, and **PostgreSQL**
-- 🔄 Design and implement **CI/CD pipelines** with GitHub Actions and Docker containerization
-- ☁️ Deploy and manage cloud infrastructure on **AWS** (EC2, S3, CloudFront, Lambda)
-- 🔐 Develop secure **REST & GraphQL APIs** with JWT authentication and Spring Security
-- 📊 Optimize database performance and design relational schemas
-- 🐳 Containerize applications ensuring consistency across development, testing, and production environments
-
-## 💡 Featured Projects
-
-### 📡 Real-time Data Transmission API
-Integration system with Wialon implementing REST, WebSocket, and Polling protocols. Features SUTRAN validation, asynchronous queues (Bull/Redis), PostgreSQL database, and Docker containerization.
-
-### 💳 Billing Gateway API
-REST Gateway deployed on Windows Server acting as a secure proxy for billing endpoints, integrated with Ationet SAAS platform.
-
-### 🏢 ERP Infrastructure
-Complete infrastructure design with PostgreSQL databases, GraphQL APIs, and AWS deployment using CloudFront and S3 for content distribution.
-
-### 🍽️ Restaurant Booking Platform
-Automated CI/CD pipelines, Docker image building, and complete application lifecycle management.
-
-### 🛒 E-Commerce Management System
-Sales and product management system built with Node.js, Sequelize, MySQL, and Vue.js.
-
-## 📈 GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AleFine&show_icons=true&theme=radical" alt="GitHub Stats" height="200" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AleFine&langs_count=8&layout=compact&theme=radical&hide=html,css" alt="Top Languages" height="200" />
-</div>
 
-## 🏆 Featured Repositories
+<img src="./assets/banner.svg" alt="Kevin Parimango - Backend &amp; Applied AI Engineer" width="100%" />
 
-<div align="center">
-  <a href="https://github.com/AleFine/proyecto_escuela">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AleFine&repo=proyecto_escuela&theme=radical" alt="School Management System" />
-  </a>
-  <a href="https://github.com/AleFine/financial-transaction-manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AleFine&repo=financial-transaction-manager&theme=radical" alt="Financial Transaction Manager" />
-  </a>
-</div>
+<a href="https://github.com/AleFine">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Backend+%26+Applied+AI+Engineer;Real-time+voice+agents+%F0%9F%8E%99%EF%B8%8F;Financial+systems+that+never+lose+a+cent+%F0%9F%92%B8;Deterministic+%C2%B7+Low+latency+%C2%B7+Observable" alt="Typing SVG" />
+</a>
 
-## 🟢 Contribution Graph
+<br/>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AleFine&theme=github)](https://github.com/ashutosh00710/github-readme-activity-graph)
+![Location](https://img.shields.io/badge/Trujillo%2C%20Peru-Remote-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Spanish](https://img.shields.io/badge/Spanish-Native-6366f1?style=for-the-badge)
+![English](https://img.shields.io/badge/English-B1%20(technical%20reading)-6366f1?style=for-the-badge)
 
-## 🔗 Connect With Me
-
-<div align="center">
-  <a href="mailto:keving.kpg@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/kevin-e-parimango-gómez-832315174">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://wa.me/51929686486">
-    <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AleFine&color=blueviolet&style=flat-square" alt="Profile Views" />
-  
-  **💡 "Building scalable solutions with clean code and reliable infrastructure"**
-</div>
+## 👋 About me
+
+I'm a software engineer focused on **backend systems** (Node.js / NestJS, Python) and **production conversational AI**.
+
+I like building things that have to be *right*: strictly consistent financial architectures, multi-tenant speech-to-speech voice platforms and RAG pipelines, with an eye on **determinism, low latency, observability and operating cost**.
+
+- 🎙️ Currently working on **real-time voice agents** and the infrastructure around them
+- 💳 Experience designing **ledger-based financial systems** with event sourcing and idempotency
+- 🧪 I care about **evaluation**: if an LLM is in production, it should be measured
+- 🎓 Systems Engineering, Universidad Nacional de Trujillo
+
+## 🛠️ Tech stack
+
+**Core backend & frontend**
+
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,postgres,redis,react,nextjs&theme=dark" alt="Core stack" />
+
+**Applied AI & voice**
+
+![Speech-to-Speech](https://img.shields.io/badge/Speech--to--Speech-6366f1?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio%20Media%20Streams-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![LiveKit](https://img.shields.io/badge/LiveKit%20%2F%20SIP-1a1a1a?style=flat-square)
+![Pipecat](https://img.shields.io/badge/Pipecat-0f172a?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-Qdrant%20%2B%20BGE--M3-DC244C?style=flat-square)
+![Function Calling](https://img.shields.io/badge/Function%20Calling-6366f1?style=flat-square)
+![LLMOps](https://img.shields.io/badge/LLMOps-LLM--as--judge%20%C2%B7%20Guardrails%20%C2%B7%20Cost%20control-0f172a?style=flat-square)
+
+**Architecture & data**
+
+![DDD](https://img.shields.io/badge/DDD-0f172a?style=flat-square)
+![Event Sourcing](https://img.shields.io/badge/Event%20Sourcing-0f172a?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0f172a?style=flat-square)
+![Transactional Outbox](https://img.shields.io/badge/Transactional%20Outbox-0f172a?style=flat-square)
+![RLS](https://img.shields.io/badge/Row--Level%20Security-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![REST](https://img.shields.io/badge/REST-009688?style=flat-square)
+![SSE](https://img.shields.io/badge/SSE-0f172a?style=flat-square)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white)
+
+**Infrastructure & quality**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git&theme=dark" alt="Infra" />
+
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-EC2%20%C2%B7%20S3%20%C2%B7%20CloudFront%20%C2%B7%20Lambda-232F3E?style=flat-square)
 
 <details>
-<summary>✨ Click for a surprise</summary>
-<pre>
-██╗  ██╗███████╗██╗   ██╗██╗███╗   ██╗     ██████╗  ██████╗ ███╗   ███╗███████╗███████╗
-██║ ██╔╝██╔════╝██║   ██║██║████╗  ██║    ██╔════╝ ██╔═══██╗████╗ ████║██╔════╝╚══███╔╝
-█████╔╝ █████╗  ██║   ██║██║██╔██╗ ██║    ██║  ███╗██║   ██║██╔████╔██║█████╗    ███╔╝ 
-██╔═██╗ ██╔══╝  ╚██╗ ██╔╝██║██║╚██╗██║    ██║   ██║██║   ██║██║╚██╔╝██║██╔══╝   ███╔╝  
-██║  ██╗███████╗ ╚████╔╝ ██║██║ ╚████║    ╚██████╔╝╚██████╔╝██║ ╚═╝ ██║███████╗███████╗
-╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚═╝╚═╝  ╚═══╝     ╚═════╝  ╚═════╝ ╚═╝     ╚═╝╚══════╝╚══════╝
-</pre>
+<summary><b>Also worked with</b></summary>
+<br/>
 
-**🚀 Full Stack Developer & DevOps Engineer**
-**🎯 Specialized in scalable architectures and CI/CD**
-**☁️ AWS | Docker | Spring Boot | NestJS | GraphQL**
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,laravel&theme=dark" alt="Also worked with" />
 
 </details>
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ Multi-tenant AI voice agents</h3>
+      <p>SaaS platform for clinics. Voice engine migrated from an STT–LLM–TTS cascade to WebSocket speech-to-speech over Twilio Media Streams and LiveKit/SIP.</p>
+      <ul>
+        <li>Time to first audio: <b>~2 s → &lt;500 ms (p95)</b> at 120 concurrent calls</li>
+        <li>Python state-machine orchestrator: <b>-50% tokens per call</b></li>
+        <li><b>88%</b> booking success, <b>-42%</b> cost per call</li>
+      </ul>
+      <sub><code>Python</code> · <code>WebSocket</code> · <code>Twilio</code> · <code>LiveKit</code> · <code>LLM-as-judge</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💳 Payments &amp; wallets ledger</h3>
+      <p>Trading platform module built with DDD and an immutable, event-sourced ledger with idempotent operations.</p>
+      <ul>
+        <li><b>60,000</b> monthly transactions, zero balance discrepancies</li>
+        <li>Stripe + USDT (TRC20 / BSC) deposits via Redis Pub/Sub and SSE</li>
+        <li>Credit time: <b>25 min → seconds</b></li>
+      </ul>
+      <sub><code>NestJS</code> · <code>PostgreSQL</code> · <code>Event Sourcing</code> · <code>Redis</code> · <code>Next.js</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 Multi-tenant RAG at scale</h3>
+      <p>Semantic search with BGE-M3 and Qdrant over gRPC (int8 quantization, 90k documents), synced from PostgreSQL through a transactional outbox with backpressure.</p>
+      <sub><code>Qdrant</code> · <code>BGE-M3</code> · <code>gRPC</code> · <code>Outbox</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Secure AI-powered BI</h3>
+      <p>Voice assistant that generates ECharts dashboards on top of a semantic layer with an allowlist and a parameterized SQL compiler (zero LLM interpolation), RLS, CASL permissions, kill switches and fail-closed auditing.</p>
+      <sub><code>ECharts</code> · <code>RLS</code> · <code>CASL</code> · <code>SQL</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📡 Wialon – SUTRAN telemetry gateway</h3>
+      <p>Ingestion service (REST, WebSocket, polling) with asynchronous processing to validate and transmit regulatory reports for 160 vehicles in real time.</p>
+      <sub><code>Bull</code> · <code>Redis</code> · <code>PostgreSQL</code> · <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 ERP with Clean Architecture</h3>
+      <p>Master Data and Logistics modules digitizing 1,200 daily operations, with CI/CD to AWS that cut release time from hours to under 8 minutes.</p>
+      <sub><code>NestJS</code> · <code>Next.js</code> · <code>GraphQL</code> · <code>GitHub Actions</code> · <code>AWS</code></sub>
+    </td>
+  </tr>
+</table>
+
+## 📈 GitHub stats
+
+<div align="center">
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AleFine&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AleFine&theme=tokyonight" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=AleFine&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://ghchart.rshah.org/6366f1/AleFine" alt="Contribution graph" width="90%" />
+
+</div>
+
+## 🤝 Let's connect
+
+<div align="center">
+
+<a href="mailto:keving.kpg@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/kevin-e-parimango-gómez-832315174"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://wa.me/51929686486"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=AleFine&color=6366f1&style=flat-square" alt="Profile views" />
+
+<sub>*Deterministic systems, low latency, and costs under control.*</sub>
+
+</div>
