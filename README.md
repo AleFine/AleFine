@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Kevin Parimango - Backend &amp; Applied AI Engineer" width="100%" />
 
 <a href="https://github.com/AleFine">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Backend+%26+Applied+AI+Engineer;Real-time+voice+agents+%F0%9F%8E%99%EF%B8%8F;Financial+systems+that+never+lose+a+cent+%F0%9F%92%B8;Deterministic+%C2%B7+Low+latency+%C2%B7+Observable" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Real-time+voice+agents+%F0%9F%8E%99%EF%B8%8F;Financial+systems+that+never+lose+a+cent+%F0%9F%92%B8;Deterministic+%C2%B7+Low+latency+%C2%B7+Observable" alt="Typing SVG" />
 </a>
 
 <br/>
