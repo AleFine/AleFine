@@ -8,7 +8,7 @@
 
 <br/>
 
-![Location](https://img.shields.io/badge/Trujillo%2C%20Peru-Remote-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Location](https://img.shields.io/badge/Peru-Remote-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Spanish](https://img.shields.io/badge/Spanish-Native-6366f1?style=for-the-badge)
 ![English](https://img.shields.io/badge/English-B1%20(technical%20reading)-6366f1?style=for-the-badge)
 
